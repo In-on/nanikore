@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>わらしべ長者</title>
-<meta name="claude:search" content="わらしべ長者をもとにした三人称視点の3Dブラウザゲーム。しょぼいものを1つ選び、小さな里を進みながら3人の村人と物々交換をくり返し、1分30秒後に残った1つを鑑定して金額を出す。和風のローポリ、スマホのドラッグ操作とキーボードに対応。進むほど里も品物も豪華になり、おばあちゃんや地球のようなありえない品も出てくる。物々交換ゲーム、Straw Millionaire、trading game。">
+<title>なにこれ長者</title>
+<meta name="claude:search" content="昔話「わらしべ長者」をもとにした三人称視点の3Dブラウザゲーム。しょぼいものを1つ選び、小さな里を進みながら3人の村人と物々交換をくり返し、1分30秒後に残った1つを鑑定して金額を出す。和風のローポリ、スマホのドラッグ操作とキーボードに対応。進むほど里も品物も豪華になり、おばあちゃんや地球のようなありえない品も出てくる。物々交換ゲーム、Straw Millionaire、trading game。">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <!-- ホーム画面に追加したときのアイコンと名前 -->
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="icon" type="image/png" href="icon.png">
-<meta name="apple-mobile-web-app-title" content="わらしべ長者">
-<meta name="application-name" content="わらしべ長者">
+<meta name="apple-mobile-web-app-title" content="なにこれ長者">
+<meta name="application-name" content="なにこれ長者">
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Potta+One&family=Zen+Maru+Gothic:wght@700;900&display=swap">
 <style>
 :root {
@@ -774,7 +774,7 @@ button:focus-visible {
 <div id="stick" hidden><i></i></div>
 <button id="ok" class="go pop" hidden></button>
 <div id="title" class="scr">
-  <div><h1>わらしべ<br>長者</h1><p class="lead">1分30秒の物々交換で、どこまでいける？</p></div>
+  <div><h1>なにこれ<br>長者</h1><p class="lead">1分30秒の物々交換で、どこまでいける？</p></div>
   <div><p class="best" id="best0" hidden></p><br><button id="start" class="go pop">はじめる</button></div>
 </div>
 <div id="res" class="scr" hidden>
@@ -2573,7 +2573,7 @@ button:focus-visible {
         B("#e8325a", 0.18, 0.12, 0.35, q * 0.14, 0.06, 0.07);
       }
     }, "スニーカーまではいています。"],
-    ["先代わらしべ長者", 31e7, () => PP({ k: Au, o: "#d23a28", h: "#fff", beard: "#fff", hat: "mage", cape: "#a8161c" }), "大先輩を交換してしまいましたか…。"],
+    ["先代なにこれ長者", 31e7, () => PP({ k: Au, o: "#d23a28", h: "#fff", beard: "#fff", hat: "mage", cape: "#a8161c" }), "大先輩を交換してしまいましたか…。"],
     ["当たりの宝くじ", 7e8, () => {
       B("#ffd23c", 1.1, 0.6, 0.04, 0, 0.45, 0, -0.15);
       B("#fff", 0.95, 0.46, 0.05, 0, 0.45, 0.01, -0.15);
@@ -2793,7 +2793,7 @@ button:focus-visible {
     { n: "ひまな鬼", k: "#ffb52e", o: Ink, skin: "#f0705a", hat: "horn", h: "#3a8f5a", s: 1.15, a: 1, b: 9 },
     { n: "青い顔のゆうれい", k: "#fff", o: "#cfe0ff", skin: "#cfe4ff", hat: "hood", a: 1, b: 8 }
   ];
-  const QUIP = { "うちのおばあちゃん": "あらまあ、よろしくねえ", "鑑定士本人": "え、私もですか！？", "迷子の宇宙人": "ワレワレハ、ウレシイ", "地球": "落とさないでね", "太陽": "熱いから気をつけて！", "生きたティラノ": "エサは自分でね…", "しゃべる柴犬": "さんぽ行こう！", "透明人間": "…そこにいるよ", "海ぜんぶ": "こぼさないでね", "ブラックホール": "近づきすぎ注意！", "宇宙ぜんぶ": "ぜんぶあげる！", "永遠の日曜日": "月曜はもう来ないよ", "巨大ロボット": "車庫に入らなくて…", "先代わらしべ長者": "若いの、たのんだぞ", "父のへそくり": "母さんには内緒だぞ", "きまぐれなねこ": "にゃーん", "校長先生のカツラ": "風の日に拾ったんだ", "となりの家のお父さん": "どうも、となりの者です", "担任の先生": "はい、席についてー", "3秒前の自分": "え、ぼくがもう1人！？", "Wi-Fiの電波": "パスワードはひみつ", "このゲームそのもの": "いま遊んでるやつだよ", "てれやのおばけ": "は、はずかしい…", "富士山": "重いよ、気をつけて" };
+  const QUIP = { "うちのおばあちゃん": "あらまあ、よろしくねえ", "鑑定士本人": "え、私もですか！？", "迷子の宇宙人": "ワレワレハ、ウレシイ", "地球": "落とさないでね", "太陽": "熱いから気をつけて！", "生きたティラノ": "エサは自分でね…", "しゃべる柴犬": "さんぽ行こう！", "透明人間": "…そこにいるよ", "海ぜんぶ": "こぼさないでね", "ブラックホール": "近づきすぎ注意！", "宇宙ぜんぶ": "ぜんぶあげる！", "永遠の日曜日": "月曜はもう来ないよ", "巨大ロボット": "車庫に入らなくて…", "先代なにこれ長者": "若いの、たのんだぞ", "父のへそくり": "母さんには内緒だぞ", "きまぐれなねこ": "にゃーん", "校長先生のカツラ": "風の日に拾ったんだ", "となりの家のお父さん": "どうも、となりの者です", "担任の先生": "はい、席についてー", "3秒前の自分": "え、ぼくがもう1人！？", "Wi-Fiの電波": "パスワードはひみつ", "このゲームそのもの": "いま遊んでるやつだよ", "てれやのおばけ": "は、はずかしい…", "富士山": "重いよ、気をつけて" };
   const tree = (x, z, c, c2, s = 1) => {
     C(Dk, 0.16 * s, 0.22 * s, 1.2 * s, x, 0.6 * s, z);
     S(c, 1.1 * s, x, 2 * s, z, 1, 0.9, 1);
@@ -3206,7 +3206,7 @@ button:focus-visible {
     }
     return (o || "0") + "円";
   };
-  const RANK = [[5e15, "宇宙のオーナー"], [1e15, "銀河の大富豪"], [5e13, "地球の持ち主"], [1e12, "国より金持ち"], [1e10, "伝説のわらしべ長者"], [1e9, "天下一の大長者"], [1e8, "億万長者"], [1e7, "りっぱな長者"], [1e6, "お金持ち"], [1e5, "やり手の商人"], [1e4, "かけ出し商人"], [1e3, "おこづかい名人"], [100, "物々交換見習い"], [0, "わらの人"]];
+  const RANK = [[5e15, "宇宙のオーナー"], [1e15, "銀河の大富豪"], [5e13, "地球の持ち主"], [1e12, "国より金持ち"], [1e10, "伝説のなにこれ長者"], [1e9, "天下一の大長者"], [1e8, "億万長者"], [1e7, "りっぱな長者"], [1e6, "お金持ち"], [1e5, "やり手の商人"], [1e4, "かけ出し商人"], [1e3, "おこづかい名人"], [100, "物々交換見習い"], [0, "わらの人"]];
   const KEY = "warashibe-best2";
   let best = 0;
   try {
@@ -3316,14 +3316,14 @@ button:focus-visible {
     $("low").hidden = false;
     c.scrollLeft = c.scrollWidth;
     $("copy").textContent = "結果をコピー";
-    last = `わらしべ長者
+    last = `なにこれ長者
 「${chain[0].n}」から${chain.length - 1}回の交換で「${it.n}」に！
 鑑定額：${yen(v)}（${rk}）`;
     const own = location.protocol == "https:" && !/claude/.test(location.hostname) && self === top;
-    $("xpost").href = "https://x.com/intent/tweet?text=" + encodeURIComponent(`わらしべ長者で「${chain[0].n}」が「${it.n}」になった！
+    $("xpost").href = "https://x.com/intent/tweet?text=" + encodeURIComponent(`なにこれ長者で「${chain[0].n}」が「${it.n}」になった！
 鑑定額は ${yen(v)}！
 称号：${rk}
-#わらしべ長者` + (own ? "\n" + location.origin + location.pathname : ""));
+#なにこれ長者` + (own ? "\n" + location.origin + location.pathname : ""));
   }
   $("start").onclick = () => {
     audio2();
