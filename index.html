@@ -231,6 +231,40 @@ button:focus-visible {
   background: #8b8177;
   color: #fff;
 }
+.tag.niji {
+  border-color: #5a1a6a;
+  font-size: 17px;
+  background:
+    linear-gradient(
+      90deg,
+      #ff9fb0,
+      #ffd98a,
+      #f6ff9a,
+      #a8f5b0,
+      #a0dcff,
+      #d6b0ff);
+}
+.tag.kami {
+  border-color: #ffe14a;
+  font-size: 18px;
+  color: #fff;
+  background:
+    linear-gradient(
+      90deg,
+      #2a0f6a,
+      #7a1fb0,
+      #1f4fd0);
+  box-shadow: 0 0 14px 3px #b07cff;
+}
+.tag.no {
+  box-shadow: none;
+}
+.tag.niji.no,
+.tag.kami.no {
+  background: #8b8177;
+  border-color: var(--ink);
+  color: #fff;
+}
 .tag.big.no {
   background: #8b8177;
   border-color: var(--ink);
@@ -677,6 +711,224 @@ button:focus-visible {
   justify-content: center;
   flex-wrap: wrap;
 }
+#new {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 19%;
+  margin: auto;
+  width: 290px;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  border-radius: 14px;
+  border: 3px solid #fff;
+  padding: 6px 10px;
+  color: #fff;
+  font-size: 18px;
+  background:
+    linear-gradient(
+      90deg,
+      #d2306a,
+      #b06a10,
+      #2f8a4a,
+      #1f6fd0,
+      #7a2fc0);
+}
+#new.k {
+  background:
+    linear-gradient(
+      90deg,
+      #2a0f6a,
+      #8a1fb0,
+      #1f4fd0);
+  border-color: #ffe14a;
+}
+#new.on {
+  animation: nw 2.6s both;
+}
+@keyframes nw {
+  0% {
+    opacity: 0;
+    transform: scale(.5);
+  }
+  12% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  20%, 80% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+#title .sub {
+  margin-top: 14px;
+  font-size: 18px;
+  color: var(--ink);
+}
+.dot {
+  display: inline-block;
+  background: var(--red);
+  color: #fff;
+  border-radius: 9px;
+  font-size: 13px;
+  padding: 0 7px;
+  margin-left: 6px;
+}
+#zk {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: #241a4a;
+  color: #fff;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  z-index: 9;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(14px, env(safe-area-inset-left, 0px));
+}
+#zk .in {
+  max-width: 760px;
+  margin: auto;
+}
+#zk .hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#zk h2 {
+  font-weight: 400;
+  font-size: 32px;
+  margin: 0;
+  line-height: 1.2;
+}
+#zk h3 {
+  font-size: 19px;
+  margin: 18px 0 8px;
+}
+#zx {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--washi);
+  color: var(--ink);
+  font-size: 22px;
+  padding: 0;
+  flex: none;
+}
+#zbar {
+  height: 16px;
+  border-radius: 9px;
+  background: #120c2c;
+  overflow: hidden;
+  margin-top: 8px;
+}
+#zbar i {
+  display: block;
+  height: 100%;
+  background:
+    linear-gradient(
+      90deg,
+      #ff6f91,
+      #ffd23c,
+      #5fd08a,
+      #4bb8ff,
+      #b07cff);
+}
+.zg {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  grid-gap: 10px;
+}
+.zg button {
+  border-radius: 14px;
+  padding: 6px 4px 8px;
+  font-size: 13px;
+  line-height: 1.25;
+  text-align: center;
+  min-height: 128px;
+  color: var(--ink);
+  background:
+    linear-gradient(
+      135deg,
+      #ffc0cb,
+      #ffe3a0,
+      #c8f7c0,
+      #b0e2ff,
+      #dcc0ff);
+  border: 3px solid #fff;
+}
+.zg.k button {
+  color: #fff;
+  background:
+    linear-gradient(
+      150deg,
+      #1c0f5a,
+      #7a1fb0 60%,
+      #1f5fd8);
+  border-color: #ffe14a;
+}
+.zg button.l,
+.zg.k button.l {
+  background: #352a63;
+  border-color: #574a8c;
+  color: #b9b0dd;
+}
+.zg img {
+  width: 72px;
+  height: 72px;
+  display: block;
+  margin: 0 auto 4px;
+}
+.zg .l img,
+#zd .l {
+  filter: brightness(0);
+  opacity: .55;
+}
+#zd {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(12, 6, 36, .8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 10;
+}
+#zd > div {
+  background: var(--washi);
+  color: var(--ink);
+  border: 4px solid #ffe14a;
+  border-radius: 22px;
+  padding: 16px 18px 20px;
+  max-width: 340px;
+  width: 100%;
+  text-align: center;
+}
+#zd img {
+  width: 170px;
+  height: 170px;
+}
+#zd h4 {
+  font-size: 25px;
+  line-height: 1.2;
+  margin: 0;
+  font-weight: 400;
+}
+#zd p {
+  margin: 8px 0;
+}
+#zd button {
+  width: 100%;
+}
 #fade {
   position: fixed;
   top: 0;
@@ -768,20 +1020,23 @@ button:focus-visible {
   <div id="row"><div id="have"><img alt=""><div><small></small><span></span></div></div><div id="place"></div></div>
   <div id="deal" hidden><div class="who"><span id="whoN"></span><span id="mood"></span></div><div id="swap"></div></div>
 </div>
-<div id="edge"></div><div id="rays"></div><div id="combo" class="pop"></div>
+<div id="new"></div><div id="edge"></div><div id="rays"></div><div id="combo" class="pop"></div>
 <div id="toast" class="pop" role="status"></div>
 <div id="hint" hidden><span></span></div>
 <div id="stick" hidden><i></i></div>
 <button id="ok" class="go pop" hidden></button>
 <div id="title" class="scr">
   <div><h1>なにこれ<br>長者</h1><p class="lead">1分30秒の物々交換で、どこまでいける？</p></div>
-  <div><p class="best" id="best0" hidden></p><br><button id="start" class="go pop">はじめる</button></div>
+  <div><p class="best" id="best0" hidden></p><br><button id="start" class="go pop">はじめる</button><br><button class="sub zb">レア図鑑 <span></span></button></div>
 </div>
 <div id="res" class="scr" hidden>
   <div><p id="rname" class="pop"></p><div id="price" class="pop"></div><p id="talk"></p><div id="rank" class="pop" hidden></div></div>
   <div id="low" hidden><p class="best" id="best1" style="color:var(--ink);display:inline-block"></p><div id="chain"></div>
-  <div class="btns"><button id="again" class="go">もう一回</button><a id="xpost" class="xb" target="_blank" rel="noopener" href="https://x.com/intent/tweet">Xで自慢</a><button id="copy" class="sub" style="color:var(--ink)">結果をコピー</button></div></div>
+  <div class="btns"><button id="again" class="go">もう一回</button><a id="xpost" class="xb" target="_blank" rel="noopener" href="https://x.com/intent/tweet">Xで自慢</a><button class="sub zb" style="color:var(--ink)">レア図鑑 <span></span></button><button id="copy" class="sub" style="color:var(--ink)">結果をコピー</button></div></div>
 </div>
+<div id="zk" role="dialog" aria-label="レア図鑑" hidden><div class="in"><div class="hd"><h2 class="pop">レア図鑑</h2><button id="zx" aria-label="閉じる">✕</button></div><div id="zc"></div><div id="zbar"><i></i></div>
+<h3>虹レア（20個目の里から）</h3><div class="zg" id="z2"></div><h3>神レア（25個目の里から）</h3><div class="zg k" id="z3"></div></div></div>
+<div id="zd" hidden><div><img alt=""><h4 class="pop"></h4><p id="zv"></p><p id="zs"></p><button class="go">とじる</button></div></div>
 <div id="fade"></div>
 <script>/**
  * @license
@@ -912,10 +1167,18 @@ button:focus-visible {
     const o = fit2(model2(it), size3 * (1 + grand(it) * 0.45));
     scene.add(o);
     if (it.v >= 1e6) {
-      const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: RAY[it.v >= 1e9 ? 1 : 0], transparent: true, depthWrite: false, fog: false }));
-      s.userData.k = size3 * (1.6 + grand(it) * 1.5);
+      const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: RAY[tier(it) - 1], transparent: true, depthWrite: false, fog: false }));
+      s.userData.k = size3 * (1.6 + grand(it) * 1.5) * (tier(it) > 2 ? 1.25 : 1);
+      s.userData.d = 1;
       scene.add(s);
       auras.push({ s, o });
+      if (tier(it) > 2) {
+        const w = s.clone();
+        w.material = s.material.clone();
+        w.userData = { k: s.userData.k * 0.72, d: -1.7 };
+        scene.add(w);
+        auras.push({ s: w, o });
+      }
     }
     return o;
   }, makeRoom2 = function(i) {
@@ -991,7 +1254,7 @@ button:focus-visible {
       rare.splice(k, 1);
     }
     if (!out.some((x) => x.lv > cur.lv)) {
-      const up = I.filter((x) => x.lv > cur.lv && !out.includes(x)).sort((a, b) => a.lv - b.lv)[0];
+      const up = I.filter((x) => x.lv > cur.lv && x.v < cap() && !out.includes(x)).sort((a, b) => a.lv - b.lv)[0];
       const w = out.findIndex((x) => x.v >= RARE);
       if (up) out[w < 0 ? 0 : w] = up;
     }
@@ -1009,11 +1272,13 @@ button:focus-visible {
       pool[lucky] = FUKU;
     }
     let dream = -1;
-    if (st.live && st.t < 35 && !st.dream && lucky < 0 && R() < 0.35) {
-      st.dream = 1;
+    if (st.room >= NIJI_ROOM && lucky < 0 && R() < 0.5) {
       dream = order[0];
-      const c = I.filter((x) => x.v >= 1e9 && x != st.item && !os.includes(x)).sort((a, b) => a.v - b.v);
-      os[dream] = c[Math.floor(c.length * R() ** 1.7)];
+      const lo = st.room >= KAMI_ROOM && R() < 0.6 ? KAMI : NIJI, c = I.filter((x) => x.v >= lo && x.v < (lo == KAMI ? Infinity : KAMI) && x != st.item && !os.includes(x)).sort((a, b) => a.v - b.v);
+      let q = c[Math.floor(c.length * R() ** 1.5)];
+      const nw = c.filter((x) => !zk[x.n]);
+      if (zk[q.n] && nw.length && R() < 0.7) q = pick(nw);
+      os[dream] = q;
     }
     saw(os);
     os.forEach((it, k) => {
@@ -1023,7 +1288,7 @@ button:focus-visible {
       r.g.add(g);
       const n = { g, it, w: pool[k], x, z: z - r.i * ROOM, t: R() * 9, fuku: k == lucky };
       n.dream = k == dream;
-      n.p = n.fuku ? 1 : n.dream ? 0.08 : chance(hope.get(it));
+      n.p = n.fuku ? 1 : n.dream ? 0.1 : chance(hope.get(it));
       hold2(n, it);
       if (n.fuku || n.dream) burst2(x, 2, n.z, [Au, "#fff"], 20);
       r.npc.push(n);
@@ -1034,7 +1299,7 @@ button:focus-visible {
     const o = n.item3 = show2(it, 1.15);
     o.position.set(n.x, n.top || n.g.userData.h + 0.15, n.z);
     if (n.tag) n.tag.remove();
-    n.tag = tag(it.n, it.v >= 1e7 ? "big" : "");
+    n.tag = tag(it.n, ["", "", "niji", "kami"][tier(it)] || (it.v >= 1e7 ? "big" : ""));
   }, starters2 = function(r) {
     const pickS = shuffle(I.filter((x) => x.v <= 9)).sort((a, b) => stale(a) - stale(b)).slice(0, 3);
     saw(pickS);
@@ -1230,6 +1495,7 @@ button:focus-visible {
     $("edge").className = "";
     $("labels").textContent = "";
   }, begin2 = function() {
+    document.documentElement.style.background = document.body.style.background = "";
     stick2(null);
     clearWorld2();
     recent = [];
@@ -1278,7 +1544,7 @@ button:focus-visible {
       s.append(cell(n.it));
       $("ok").textContent = "もらう";
     } else {
-      const p = n.p, m = n.dream ? [0, 2, "夢の大勝負！"] : MOOD.find((q) => p > q[0]);
+      const p = n.p, m = n.dream ? [0, 2, tier(n.it) > 2 ? "神レア！" : "虹レア！"] : MOOD.find((q) => p > q[0]);
       $("whoN").textContent = n.w.n;
       $("mood").append(m[2]);
       for (let i = 0; i < 5; i++) {
@@ -1324,6 +1590,7 @@ button:focus-visible {
     if (R() < n.p) {
       const mine = st.item, got = n.it;
       setItem2(got, pos);
+      register2(got);
       hold2(n, mine);
       n.happy = 1;
       st.trades++;
@@ -1375,6 +1642,11 @@ button:focus-visible {
     if (!r.npc.length) people2(r);
     makeRoom2(i + 1);
     while (rooms[0].i < i - 1) drop2(rooms.shift());
+    if (i == NIJI_ROOM || i == KAMI_ROOM) {
+      toast2(i == KAMI_ROOM ? "神レア解禁！" : "虹レア解禁！", 1);
+      SE.wow();
+      kick2($("rays"));
+    }
     kick2($("place"));
     burst2(st.x, 3.4, st.z - 2.5, [AIR[THEME.indexOf(r.t)][1], "#ffffff"], 16, [AIR[THEME.indexOf(r.t)][0]], 0.7);
     const o = rooms[0];
@@ -1390,6 +1662,65 @@ button:focus-visible {
       });
       o.old = 1;
     }
+  }, zLabel2 = function() {
+    document.querySelectorAll(".zb span").forEach((e) => {
+      e.textContent = zCount() + "/" + ZL.length;
+      const d = e.parentNode.querySelector(".dot");
+      if (d) d.remove();
+      if (Object.keys(zNew).length) {
+        const q = document.createElement("b");
+        q.className = "dot";
+        q.textContent = "NEW";
+        e.after(q);
+      }
+    });
+  }, register2 = function(it) {
+    if (tier(it) < 2) return;
+    const first = !zk[it.n];
+    zk[it.n] = (zk[it.n] || 0) + 1;
+    try {
+      localStorage.setItem(ZK, JSON.stringify(zk));
+    } catch (e2) {
+    }
+    const e = $("new");
+    e.className = tier(it) > 2 ? "k" : "";
+    e.textContent = (tier(it) > 2 ? "神レア" : "虹レア") + (first ? "を図鑑に登録！" : "をゲット！");
+    kick2(e);
+    if (first) zNew[it.n] = 1;
+    zLabel2();
+  }, zOpen2 = function() {
+    $("zc").textContent = zCount() + " / " + ZL.length + " 種類";
+    $("zbar").firstChild.style.width = zCount() / ZL.length * 100 + "%";
+    for (const t of [2, 3]) {
+      const g = $("z" + t);
+      g.textContent = "";
+      ZL.filter((x) => tier(x) == t).forEach((x) => {
+        const b = document.createElement("button"), i = new Image(), got = zk[x.n];
+        i.src = icon2(x);
+        i.alt = "";
+        b.className = got ? "" : "l";
+        b.append(i, got ? x.n : "？？？");
+        if (zNew[x.n]) {
+          const q = document.createElement("b");
+          q.className = "dot";
+          q.textContent = "NEW";
+          b.append(q);
+        }
+        b.onclick = () => zShow2(x);
+        g.append(b);
+      });
+    }
+    $("zk").hidden = false;
+    $("zk").scrollTop = 0;
+    $("zx").focus({ preventScroll: true });
+  }, zShow2 = function(x) {
+    const got = zk[x.n], d = $("zd"), i = d.querySelector("img");
+    i.src = icon2(x);
+    i.className = got ? "" : "l";
+    d.querySelector("h4").textContent = got ? x.n : "？？？";
+    $("zv").textContent = got ? "値段のめやす　" + yen(x.v) : (tier(x) > 2 ? KAMI_ROOM : NIJI_ROOM) + "個目より先の里にあらわれる";
+    $("zs").textContent = got ? "鑑定士「" + x.say + "」　手に入れた回数：" + got + "回" : "まだ手に入れていません。";
+    d.hidden = false;
   }, stick2 = function(e) {
     const s = $("stick");
     if (!e) {
@@ -1578,8 +1909,8 @@ button:focus-visible {
         waves.splice(i, 1);
       }
     }
-    if (st.mode == "judge") drift2(dt, now, 200, 5, 7);
-    else drift2(dt, now, st.x, st.z, THEME.indexOf((rooms.find((q2) => q2.i == st.room) || rooms[0]).t));
+    air.visible = st.mode != "judge";
+    if (air.visible) drift2(dt, now, st.x, st.z, THEME.indexOf((rooms.find((q2) => q2.i == st.room) || rooms[0]).t));
     for (let i = auras.length; i--; ) {
       const { s, o } = auras[i];
       if (o.parent !== scene) {
@@ -1590,7 +1921,7 @@ button:focus-visible {
       }
       const k = s.userData.k * (1 + Math.sin(now * 3) * 0.06);
       s.scale.set(k, k, 1);
-      s.material.rotation = now * 0.5;
+      s.material.rotation = now * 0.5 * s.userData.d;
       s.position.set(o.position.x, o.position.y + o.userData.h * 0.5, o.position.z - 0.75);
     }
     if (st.mode == "judge" && st.rain > 0) {
@@ -1673,7 +2004,7 @@ button:focus-visible {
     ren.render(scene, cam);
     requestAnimationFrame(frame2);
   };
-  var mat = mat2, put = put2, model = model2, fit = fit2, icon = icon2, person = person2, show = show2, makeRoom = makeRoom2, drop = drop2, offers = offers2, people = people2, hold = hold2, starters = starters2, audio = audio2, wire = wire2, osc = osc2, bar = bar2, play = play2, tune = tune2, dress = dress2, setItem = setItem2, kick = kick2, toast = toast2, bit = bit2, burst = burst2, wave = wave2, combo = combo2, drift = drift2, clearWorld = clearWorld2, begin = begin2, hint = hint2, showTime = showTime2, openDeal = openDeal2, speak = speak2, openGate = openGate2, deal = deal2, enter = enter2, stick = stick2, size = size2, label = label2, step = step2, titleScene = titleScene2, frame = frame2;
+  var mat = mat2, put = put2, model = model2, fit = fit2, icon = icon2, person = person2, show = show2, makeRoom = makeRoom2, drop = drop2, offers = offers2, people = people2, hold = hold2, starters = starters2, audio = audio2, wire = wire2, osc = osc2, bar = bar2, play = play2, tune = tune2, dress = dress2, setItem = setItem2, kick = kick2, toast = toast2, bit = bit2, burst = burst2, wave = wave2, combo = combo2, drift = drift2, clearWorld = clearWorld2, begin = begin2, hint = hint2, showTime = showTime2, openDeal = openDeal2, speak = speak2, openGate = openGate2, deal = deal2, enter = enter2, zLabel = zLabel2, register = register2, zOpen = zOpen2, zShow = zShow2, stick = stick2, size = size2, label = label2, step = step2, titleScene = titleScene2, frame = frame2;
   const $ = (i) => document.getElementById(i);
   const PI = Math.PI, R = Math.random, rnd = (a, b) => a + R() * (b - a), pick = (a) => a[R() * a.length | 0], clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const shuffle = (a) => {
@@ -2617,11 +2948,11 @@ button:focus-visible {
       S("~#ff9a3d", 0.2, 0, 0.42, 0.05, 1, 1, 0.3);
       for (let i = 0; i < 8; i++) B("~#ff9a3d", 0.04, 0.1, 0.04, Math.sin(i * 0.785) * 0.29, 0.42 + Math.cos(i * 0.785) * 0.29, 0.05, 0, 0, -i * 0.785);
     }, "月曜日が来ません。全国民が欲しがります。"],
-    ["オーロラの反物", 21e11, () => {
+    ["オーロラの反物", 21e10, () => {
       for (let i = 0; i < 11; i++) B("?" + ["#5fffb0", "#5fd0ff", "#b07cff"][i % 3], 0.13, 0.9 - Math.abs(i - 5) * 0.05, 0.05, -0.6 + i * 0.12, 0.6 + Math.sin(i) * 0.06, Math.sin(i * 0.9) * 0.16, 0, Math.cos(i * 0.9) * 0.7);
       C("*#cfd6de", 0.05, 0.05, 1.4, 0, 1.1, 0, 0, 0, PI / 2);
     }, "まさか巻いて持ってくるとは。"],
-    ["北極まるごと", 42e11, () => {
+    ["北極まるごと", 42e10, () => {
       C("#4bb8e8", 0.7, 0.7, 0.08, 0, 0.04, 0);
       C("#eefaff", 0.5, 0.62, 0.25, 0, 0.18, 0, 0, 0, 0, 7);
       S("#fff", 0.2, 0, 0.45, 0, 1.3, 0.9, 0.9);
@@ -2631,7 +2962,7 @@ button:focus-visible {
       C("#d23a28", 0.02, 0.02, 0.6, -0.35, 0.6, 0);
       B("#d23a28", 0.22, 0.14, 0.02, -0.23, 0.82, 0);
     }, "しろくま1頭つき。冷とう便で届きました。"],
-    ["海ぜんぶ", 83e11, () => {
+    ["海ぜんぶ", 83e10, () => {
       C("#c8d4dc", 0.62, 0.42, 0.5, 0, 0.27, 0);
       S("#1f7fd0", 0.58, 0, 0.52, 0, 1, 0.22, 1);
       for (let i = 0; i < 4; i++) T("#fff", 0.12, 0.03, -0.3 + i * 0.2, 0.6, 0.1, 0, 0, 0, PI);
@@ -2639,19 +2970,13 @@ button:focus-visible {
       C("#2f5d9a", 0.13, 0.02, 0.2, -0.2, 0.82, -0.1, 0, 0, 0.6);
       for (const q of [-1, 1]) C("#8fe0ff", 0.015, 0.03, 0.22, 0.1 + q * 0.05, 0.95, -0.1, 0, 0, -q * 0.4);
     }, "バケツに入れたんですか。クジラもいます。"],
-    ["土星", 21e12, () => {
-      S("*#e8b86a", 0.4, 0, 0.6, 0);
-      T("#f7e0a8", 0.62, 0.05, 0, 0.6, 0, PI / 2 - 0.35);
-      T("#c98f4a", 0.74, 0.035, 0, 0.6, 0, PI / 2 - 0.35);
-      T("#d99a4a", 0.385, 0.03, 0, 0.66, 0, PI / 2);
-    }, "わっかは取り外せるそうです。"],
     ["地球", 1e14, () => {
       S("#1f86e0", 0.55, 0, 0.6, 0);
       for (const p of [[0.15, 0.85, 0.36, 0.22], [-0.3, 0.7, 0.34, 0.17], [0.3, 0.4, 0.36, 0.18], [-0.15, 0.3, 0.4, 0.13], [-0.4, 0.5, -0.25, 0.22], [0.35, 0.7, -0.3, 0.24], [0, 0.95, -0.3, 0.17]]) S("#4fb04a", p[3], p[0], p[1], p[2], 1, 1, 0.7);
       for (const y of [1.12, 0.08]) S("#fff", 0.17, 0, y, 0, 1.2, 0.4, 1.2);
       T("?#ffffff", 0.6, 0.03, 0, 0.65, 0, PI / 2 - 0.2, 0.2);
     }, "私たち、いま、どこに立っているんですか！？"],
-    ["太陽", 3e14, () => {
+    ["太陽", 95e10, () => {
       S("~#ff9a1f", 0.42, 0, 0.6, 0);
       S("~#ffd23c", 0.37, 0, 0.62, 0.1);
       for (let i = 0; i < 12; i++) {
@@ -2662,12 +2987,12 @@ button:focus-visible {
       S(Ink, 0.05, 0.13, 0.68, 0.44);
       T(Ink, 0.11, 0.02, 0, 0.58, 0.45, 0, 0, PI, PI);
     }, "あっつ！！ ひげがこげました！"],
-    ["ブラックホール", 8e14, () => {
+    ["ブラックホール", 66e10, () => {
       S("~#050308", 0.33, 0, 0.6, 0);
       ["#ffb52e", "#ff5a7a", "#b07cff", "#5fd0ff"].forEach((c, i) => T("~" + c, 0.45 + i * 0.1, 0.035, 0, 0.6, 0, PI / 2 - 0.35));
       T("~#fff3c0", 0.36, 0.02, 0, 0.6, 0);
     }, "す、吸いこまれるぅぅぅ…！！"],
-    ["天の川銀河", 2e15, () => {
+    ["天の川銀河", 77e10, () => {
       S("~#fff3c0", 0.16, 0, 0.6, 0, 1, 0.7, 1);
       for (let i = 0; i < 70; i++) {
         const q = 0.12 + i * 95e-4, a = i * 0.13 + i % 2 * PI;
@@ -2723,7 +3048,417 @@ button:focus-visible {
       S(Ink, 0.09, 0, 0.47, 0.08, 1, 1, 0.5);
       S("~#d23a28", 0.07, 0.2, 0.22, 0.07, 1, 1, 0.3);
       B("~#f4c04a", 0.45, 0.05, 0.02, -0.03, 1.17, 0.065);
-    }, "も、もしかして私もこの中に…！？"]
+    }, "も、もしかして私もこの中に…！？"],
+    /* --- 追加の品 --- */
+    ["えんぴつの芯だけ", 1, () => {
+      C(Ink, 0.03, 0.03, 0.7, 0, 0.4, 0, 0, 0, 0.7);
+      C(Ink, 2e-3, 0.03, 0.12, -0.27, 0.67, 0, 0, 0, 0.7);
+    }, "持つと手が真っ黒になります。"],
+    ["ふくろ入りの空気", 2, () => {
+      S("?#cfe8f5", 0.38, 0, 0.4, 0, 1, 1.05, 0.7);
+      C("#e8325a", 0.1, 0.03, 0.2, 0, 0.86, 0);
+    }, "新鮮です。たぶん。"],
+    ["使い終わったカイロ", 2, () => {
+      B("#f0ead8", 0.6, 0.75, 0.12, 0, 0.42, 0);
+      B("#e8432e", 0.4, 0.14, 0.13, 0, 0.58, 0);
+      B("#b8a88a", 0.3, 0.05, 0.13, 0, 0.35, 0);
+    }, "カチカチです。心は温まりません。"],
+    ["どこかのカギ", 6, () => {
+      T(Au, 0.17, 0.05, 0, 0.75, 0);
+      C(Au, 0.045, 0.045, 0.55, 0, 0.33, 0);
+      B(Au, 0.16, 0.07, 0.05, 0.1, 0.14, 0);
+      B(Au, 0.12, 0.07, 0.05, 0.08, 0.27, 0);
+    }, "どこの扉か、だれも知りません。"],
+    ["取れたボタン", 7, () => {
+      C("#4bb8e8", 0.32, 0.32, 0.1, 0, 0.36, 0, PI / 2);
+      T("#2f8fc0", 0.29, 0.04, 0, 0.36, 0.05);
+      for (const p of [[-0.08, 0.28], [0.08, 0.28], [-0.08, 0.44], [0.08, 0.44]]) C(Ink, 0.035, 0.035, 0.12, p[0], p[1], 0, PI / 2);
+    }, "持ち主のシャツは今、開いています。"],
+    ["期限切れの納豆", 9, () => {
+      B("#fff", 0.7, 0.25, 0.6, 0, 0.13, 0);
+      for (let i = 0; i < 14; i++) S("#a8702f", 0.09, Math.cos(i * 2.4) * 0.05 * (i % 5 + 1), 0.28 + i % 3 * 0.04, Math.sin(i * 2.4) * 0.045 * (i % 5 + 1), 1, 0.8, 0.8);
+      C("#fff6df", 0.012, 0.012, 0.5, 0.1, 0.55, 0, 0, 0, 0.3);
+    }, "もともとくさっているので、わかりません。"],
+    ["落とした手ぶくろ", 12, () => {
+      B("#d23a28", 0.36, 0.4, 0.16, 0, 0.35, 0);
+      for (let i = 0; i < 4; i++) C("#d23a28", 0.045, 0.05, 0.26, -0.13 + i * 0.088, 0.65, 0);
+      C("#d23a28", 0.05, 0.06, 0.25, 0.25, 0.42, 0, 0, 0, -0.8);
+      B("#fff", 0.4, 0.14, 0.19, 0, 0.12, 0);
+    }, "へいの上にそっと置いてありました。"],
+    ["ダンゴムシの行列", 16, () => {
+      for (let k = 0; k < 3; k++) {
+        S("#6b6f7a", 0.16, -0.4 + k * 0.4, 0.13, k % 2 * 0.14, 1.2, 0.8, 1);
+        for (let i = 0; i < 3; i++) T("#4a4d57", 0.13, 0.015, -0.48 + k * 0.4 + i * 0.08, 0.12, k % 2 * 0.14, 0, PI / 2);
+      }
+    }, "先頭がだれか、もめています。"],
+    ["折り紙のツル", 22, () => {
+      C("#ff8fb0", 0.02, 0.24, 0.4, 0, 0.35, 0, 0, PI / 4, 0, 4);
+      for (const q of [-1, 1]) C("#ff8fb0", 0, 0.2, 0.6, q * 0.36, 0.55, 0, 0, 0, -q * 1.05, 4).scale.z = 0.2;
+      C("#ff8fb0", 0, 0.07, 0.55, 0, 0.6, 0.32, 0.6, 0, 0, 4);
+      C("#ff8fb0", 0, 0.07, 0.5, 0, 0.55, -0.32, -0.7, 0, 0, 4);
+    }, "1羽目。あと999羽です。"],
+    ["芯でできた剣", 28, () => {
+      C("#c9a26a", 0.09, 0.09, 0.8, 0, 0.65, 0);
+      C("#8a6a40", 0.06, 0.06, 0.82, 0, 0.65, 0);
+      C("#e8325a", 0.05, 0.05, 0.45, 0, 0.27, 0, 0, 0, PI / 2);
+      C("#c9a26a", 0.07, 0.07, 0.25, 0, 0.12, 0);
+    }, "トイレットペーパー製。小学生最強です。"],
+    ["四つ葉のクローバー", 44, () => {
+      for (let i = 0; i < 4; i++) {
+        const a = i * PI / 2 + PI / 4;
+        S("#3fa34a", 0.19, Math.cos(a) * 0.18, 0.6 + Math.sin(a) * 0.18, 0, 1, 1, 0.25);
+      }
+      C("#2f7a3a", 0.025, 0.03, 0.5, 0.05, 0.25, 0, 0, 0, 0.15);
+    }, "1枚は、のりでくっつけてあります。"],
+    ["当たりのアイス棒", 75, () => {
+      B("#e8c890", 0.2, 0.85, 0.06, 0, 0.45, 0);
+      B("#d2467a", 0.05, 0.2, 0.07, 0, 0.6, 0.01);
+      B("#d2467a", 0.14, 0.04, 0.07, 0, 0.6, 0.01);
+      S("#e8c890", 0.1, 0, 0.87, 0, 1, 1, 0.3);
+    }, "「もう1本」。永遠に続くやつです。"],
+    ["カセットテープ", 95, () => {
+      B("#3b3d48", 0.85, 0.55, 0.12, 0, 0.35, 0);
+      B("#ffb52e", 0.72, 0.25, 0.13, 0, 0.42, 0);
+      for (const q of [-1, 1]) {
+        C("#fff", 0.08, 0.08, 0.14, q * 0.18, 0.38, 0, PI / 2);
+        C(Ink, 0.035, 0.035, 0.15, q * 0.18, 0.38, 0, PI / 2);
+      }
+    }, "えんぴつを1本、一緒にどうぞ。"],
+    ["最後のポテチ1枚", 130, () => {
+      S("#f0c04a", 0.38, 0, 0.35, 0, 1.1, 0.75, 0.14);
+      S("#d99a2f", 0.08, -0.1, 0.4, 0.05, 1, 1, 0.2);
+      S("#d99a2f", 0.06, 0.15, 0.28, 0.05, 1, 1, 0.2);
+    }, "ふくろの底で、奇跡的に割れていません。"],
+    ["のびたカップめん", 165, () => {
+      C("#fff", 0.36, 0.26, 0.62, 0, 0.31, 0);
+      C("#e8432e", 0.345, 0.31, 0.2, 0, 0.36, 0);
+      for (let i = 0; i < 9; i++) T("#f5dc9a", 0.12, 0.03, Math.cos(i * 2.4) * 0.14, 0.66 + i % 3 * 0.04, Math.sin(i * 2.4) * 0.14, PI / 2 + i * 0.3, i);
+    }, "お湯を入れて40分たっています。"],
+    ["名前つきのプリン", 240, () => {
+      C("#f7d977", 0.26, 0.36, 0.4, 0, 0.24, 0);
+      C("#7a3a12", 0.25, 0.27, 0.1, 0, 0.48, 0);
+      C("#fff", 0.45, 0.36, 0.05, 0, 0.03, 0);
+      B("#fff", 0.34, 0.16, 0.02, 0, 0.24, 0.36);
+      B(Ink, 0.2, 0.03, 0.03, 0, 0.24, 0.365);
+    }, "冷蔵庫の持ち主が、もう探しています。"],
+    ["おふろのアヒル", 480, () => {
+      S("#ffd93d", 0.32, 0, 0.28, 0, 1.15, 0.85, 1);
+      S("#ffd93d", 0.22, 0.15, 0.68, 0);
+      C("#ff7a2a", 0.02, 0.09, 0.2, 0.42, 0.66, 0, 0, 0, -PI / 2);
+      S(Ink, 0.035, 0.26, 0.75, 0.14);
+      S(Ink, 0.035, 0.26, 0.75, -0.14);
+      S("#ffd93d", 0.12, -0.36, 0.42, 0);
+    }, "鳴き声は「プピッ」です。"],
+    ["しゃべるサボテン", 650, () => {
+      C("#c9683a", 0.26, 0.2, 0.3, 0, 0.15, 0);
+      S("#4a9b3c", 0.24, 0, 0.62, 0, 1, 1.5, 1);
+      for (const q of [-1, 1]) {
+        S("#4a9b3c", 0.1, q * 0.3, 0.62 + q * 0.08, 0, 1.2, 0.8, 1);
+        S("#4a9b3c", 0.09, q * 0.38, 0.75 + q * 0.08, 0, 1, 1.4, 1);
+        S(Ink, 0.03, q * 0.09, 0.68, 0.23);
+      }
+      S("#ff6f91", 0.09, 0, 1, 0);
+      S("#c2304f", 0.05, 0, 0.54, 0.24, 1.4, 0.7, 0.4);
+    }, "「水、多いんだよね」と言っています。"],
+    ["左右ちがうサンダル", 1300, () => {
+      for (const q of [-1, 1]) {
+        const c = q < 0 ? "#4bb8e8" : "#ff8a2b";
+        S(c, 0.2, q * 0.24, 0.07, 0, 0.85, 0.35, 1.7);
+        T(q < 0 ? "#fff" : Ink, 0.13, 0.035, q * 0.24, 0.1, 0.08, 0, 0, 0, PI);
+      }
+    }, "しかも両方とも右足用です。"],
+    ["手まねきする手", 2600, () => {
+      C("#ffd9b0", 0.12, 0.15, 0.5, 0, 0.28, 0);
+      B("#ffd9b0", 0.32, 0.3, 0.13, 0, 0.64, 0);
+      for (let i = 0; i < 4; i++) C("#ffd9b0", 0.04, 0.045, 0.28, -0.12 + i * 0.08, 0.9, 0.05, 0.4);
+      C("#ffd9b0", 0.04, 0.05, 0.24, 0.23, 0.68, 0, 0, 0, -0.9);
+      C("#fff", 0.17, 0.17, 0.12, 0, 0.08, 0);
+    }, "ずっとこちらを呼んでいます。"],
+    ["金魚すくいの主", 3900, () => {
+      S("?#bfeaff", 0.46, 0, 0.45, 0, 1, 1.05, 0.9);
+      S("#ff4a2a", 0.24, 0, 0.42, 0, 1.3, 0.95, 0.8);
+      C("#ff8a5a", 0.02, 0.2, 0.28, -0.4, 0.42, 0, 0, 0, -PI / 2).scale.z = 0.3;
+      S("#fff", 0.07, 0.22, 0.5, 0.14);
+      S(Ink, 0.035, 0.25, 0.5, 0.19);
+      C("#e8325a", 0.04, 0.1, 0.2, 0, 1, 0);
+    }, "30年間、だれにもすくえなかった大物です。"],
+    ["満点のテスト", 7500, () => {
+      B("#fffdf5", 0.7, 0.95, 0.02, 0, 0.5, 0, -0.1);
+      for (const q of [-1, 1]) T("#e8203c", 0.1, 0.025, q * 0.12 + 0.04, 0.72, 0.05);
+      B("#e8203c", 0.03, 0.24, 0.03, -0.23, 0.72, 0.04);
+      for (let i = 0; i < 4; i++) B("#8b8177", 0.5, 0.025, 0.03, 0, 0.42 - i * 0.1, 0.02);
+    }, "名前を書き忘れて、0点になりました。"],
+    ["伝説のハリセン", 10500, () => {
+      for (let i = 0; i < 9; i++) B(i % 2 ? "#fff" : "#e8e0cf", 0.08, 0.75, 0.06, (i - 4) * 0.075, 0.72, 0, 0, i % 2 ? 0.6 : -0.6, -(i - 4) * 0.07);
+      C("#e8325a", 0.07, 0.07, 0.35, 0, 0.2, 0);
+    }, "3代つづく漫才コンビの家宝です。"],
+    ["ねこ入りのこたつ", 18e3, () => {
+      B("#c2304f", 1.05, 0.3, 0.95, 0, 0.17, 0);
+      for (let i = 0; i < 3; i++) B("#fff6df", 1.06, 0.04, 0.96, 0, 0.08 + i * 0.1, 0);
+      B(Wd, 0.8, 0.07, 0.72, 0, 0.36, 0);
+      S("#f58a1f", 0.09, 0.1, 0.45, 0.1);
+      S("#f0a04a", 0.17, 0.35, 0.2, 0.52);
+      for (const q of [-1, 1]) {
+        C("#f0a04a", 0, 0.06, 0.11, 0.35 + q * 0.1, 0.37, 0.52, 0, 0, 0, 4);
+        S(Ink, 0.022, 0.35 + q * 0.06, 0.22, 0.68);
+      }
+    }, "一度入ると、もう鑑定できません。"],
+    ["忍者のまきもの", 38e3, () => {
+      C("#2f7a5a", 0.13, 0.13, 0.8, 0, 0.75, 0, 0, 0, PI / 2);
+      for (const q of [-1, 1]) C(Au, 0.07, 0.07, 0.12, q * 0.46, 0.75, 0, 0, 0, PI / 2);
+      B("#fff6df", 0.7, 0.6, 0.03, 0, 0.42, 0.1);
+      for (let i = 0; i < 4; i++) B(Ink, 0.04, 0.4, 0.04, -0.24 + i * 0.16, 0.42, 0.1);
+    }, "「読んだら食べること」と書いてあります。"],
+    ["神のカラオケマイク", 47e3, () => {
+      C(Ink, 0.09, 0.06, 0.6, 0, 0.38, 0, 0, 0, -0.35);
+      S(Ag, 0.18, 0.18, 0.76, 0);
+      T(Au, 0.17, 0.03, 0.15, 0.7, 0, PI / 2, 0.35);
+      for (let i = 0; i < 3; i++) G("!#ffe14a", 0.07, -0.3 + i * 0.12, 0.6 + i * 0.2, 0);
+    }, "だれでも100点。となりの部屋も泣きます。"],
+    ["ペンギンの行列", 56e3, () => {
+      for (let k = 0; k < 3; k++) {
+        const x = -0.4 + k * 0.4, z = k % 2 * 0.2;
+        S("#23262f", 0.17, x, 0.3, z, 1, 1.5, 1);
+        S("#fff", 0.13, x, 0.27, z + 0.07, 1, 1.45, 0.95);
+        C("#ffb52e", 0.01, 0.04, 0.1, x, 0.44, z + 0.2, PI / 2);
+        for (const q of [-1, 1]) S(Ink, 0.018, x + q * 0.06, 0.48, z + 0.16);
+        S("#ffb52e", 0.07, x, 0.03, z + 0.08, 1.3, 0.4, 1);
+      }
+    }, "ついてきてしまいました。返せません。"],
+    ["空とぶほうき", 85e3, () => {
+      C(Wd, 0.035, 0.035, 1, 0, 0.62, 0, 0, 0, PI / 2 - 0.2);
+      C(Sw, 0.05, 0.2, 0.42, -0.62, 0.5, 0, 0, 0, -PI / 2 - 0.2);
+      T("#d23a28", 0.08, 0.03, -0.45, 0.53, 0, 0, PI / 2);
+      S("#6a3fd0", 0.1, 0.2, 0.78, 0, 1.6, 0.6, 1);
+      G("!#ffe14a", 0.07, 0.5, 0.95, 0);
+    }, "免許がいります。今は雨で飛べません。"],
+    ["雪女のかき氷", 13e4, () => {
+      C("?#a8d8f5", 0.36, 0.2, 0.35, 0, 0.2, 0);
+      S("#f4fbff", 0.32, 0, 0.5, 0, 1, 1.1, 1);
+      S("#4bb8ff", 0.22, 0, 0.72, 0, 1, 0.75, 1);
+      G("!#cfeaff", 0.12, 0.18, 0.85, 0.1);
+      G("!#cfeaff", 0.09, -0.18, 0.78, 0.1);
+    }, "ひと口で頭がキーンどころではありません。"],
+    ["しゃべる自動販売機", 145e3, () => {
+      B("#e0301c", 0.65, 1.15, 0.45, 0, 0.6, 0);
+      B("#dff4ff", 0.52, 0.5, 0.02, 0, 0.83, 0.23);
+      for (let i = 0; i < 8; i++) C(["#4bb8e8", "#ffb52e", "#5fc46a", "#ff6f91"][i % 4], 0.04, 0.04, 0.15, -0.18 + i % 4 * 0.12, 0.95 - (i >> 2) * 0.23, 0.25);
+      B(Ink, 0.45, 0.14, 0.02, 0, 0.2, 0.23);
+      S("~#ffe14a", 0.03, 0.2, 0.48, 0.24);
+    }, "「まいど！」が止まりません。"],
+    ["もも太郎入りの桃", 33e4, () => {
+      S("#ffb0c0", 0.44, 0, 0.44, 0, 1, 1, 0.95);
+      S("#ff8fa8", 0.3, 0.18, 0.4, 0.12);
+      T("#ff7a98", 0.42, 0.015, 0, 0.45, 0, 0, PI / 2);
+      for (const q of [-1, 1]) S("#5fb04a", 0.16, q * 0.24, 0.06, 0.1, 1.5, 0.35, 1);
+      S("#5fb04a", 0.12, 0.1, 0.92, 0, 1.8, 0.4, 1);
+    }, "中から「まだ？」と声がします。"],
+    ["うごく人体もけい", 46e4, () => {
+      for (const q of [-1, 1]) C("#f0c8a8", 0.07, 0.06, 0.45, q * 0.1, 0.22, 0);
+      B("#f0c8a8", 0.38, 0.42, 0.2, 0, 0.64, 0);
+      S("#d2304a", 0.08, -0.06, 0.72, 0.1);
+      S("#c98a4a", 0.1, 0.07, 0.6, 0.1, 1, 0.7, 0.6);
+      S("#ff9fb0", 0.09, 0, 0.5, 0.1, 1.4, 0.7, 0.6);
+      S("#f0c8a8", 0.19, 0, 1.03, 0);
+      S("#d2304a", 0.18, 0.03, 1.04, 0.02);
+      for (const q of [-1, 1]) {
+        S("#fff", 0.05, q * 0.08, 1.06, 0.17);
+        S(Ink, 0.025, q * 0.08, 1.06, 0.21);
+        C("#f0c8a8", 0.05, 0.05, 0.4, q * 0.28, 0.75, 0, 0, 0, q * 1.9);
+      }
+    }, "夜の理科室から走ってきました。"],
+    ["やる気のない忍者", 75e4, () => {
+      const g = grp(() => PP({ k: "#2c2f45", o: "#8b8ca0", hat: "hood" }, 0.9));
+      g.rotation.z = -0.28;
+      into.add(g);
+      S("?#bfe6ff", 0.12, 0.5, 1.15, 0.35);
+    }, "「今日は、しのぶ気分じゃない」そうです。"],
+    ["ざしきわらし", 99e4, () => PP({ k: "#d23a5a", o: "#ffe27a", hat: "two", h: Ink }, 0.95), "家が栄えます。おかしは毎日ください。"],
+    ["あけちゃダメな玉手箱", 19e5, () => {
+      B("#23181c", 0.8, 0.4, 0.6, 0, 0.22, 0);
+      B("#23181c", 0.86, 0.16, 0.66, 0, 0.5, 0);
+      B(Au, 0.88, 0.04, 0.68, 0, 0.42, 0);
+      T("#e8203c", 0.13, 0.035, -0.12, 0.66, 0, PI / 2);
+      T("#e8203c", 0.13, 0.035, 0.12, 0.66, 0, PI / 2);
+      S("?#ffffff", 0.2, 0.35, 0.8, 0);
+      S("?#ffffff", 0.15, -0.3, 0.75, 0.1);
+    }, "開けたので、わたくし80才になりました。"],
+    ["二度寝の神さま", 26e5, () => {
+      B("#8fb8f0", 1.2, 0.18, 0.8, 0, 0.1, 0);
+      S("#fff", 0.22, -0.38, 0.27, 0, 1, 0.5, 1.3);
+      S("#ffd9b0", 0.2, -0.34, 0.42, 0);
+      S("#fff", 0.14, -0.3, 0.32, 0.14);
+      B("#6a7fd0", 0.8, 0.26, 0.82, 0.2, 0.3, 0);
+      T("~#ffe14a", 0.17, 0.025, -0.36, 0.75, 0, PI / 2);
+      for (const q of [-1, 1]) B(Ink, 0.07, 0.015, 0.02, -0.34 + q * 0.08, 0.45, 0.19);
+    }, "「あと5分」が、もう300年続いています。"],
+    ["ドラゴンの赤ちゃん", 42e5, () => {
+      const c = "#3fae6a";
+      S(c, 0.3, 0, 0.32, 0, 1, 1.05, 1);
+      S("#ffe9a8", 0.2, 0, 0.28, 0.14, 1, 1.1, 0.8);
+      S(c, 0.26, 0, 0.78, 0.05);
+      for (const q of [-1, 1]) {
+        S("#fff", 0.08, q * 0.12, 0.84, 0.25);
+        S(Ink, 0.045, q * 0.12, 0.84, 0.31);
+        C(Au, 0, 0.05, 0.18, q * 0.13, 1.06, 0, 0, 0, -q * 0.3);
+        C("#2f8a55", 0, 0.24, 0.45, q * 0.42, 0.55, -0.1, 0, 0, -q * 1.2, 3).scale.z = 0.2;
+      }
+      S(c, 0.12, 0, 0.72, 0.3, 1.2, 0.7, 0.8);
+      C(c, 0.01, 0.1, 0.4, 0, 0.15, -0.38, -1.2);
+      S("~#ff9a3d", 0.06, 0.03, 0.7, 0.48);
+    }, "くしゃみで、机が少しこげました。"],
+    ["ユニコーン", 7e6, () => {
+      const c = "#fff6fb";
+      S(c, 0.28, 0, 0.58, 0, 1.5, 0.9, 0.8);
+      for (const x of [-0.28, 0.28]) for (const z of [-0.12, 0.12]) C(c, 0.055, 0.045, 0.48, x, 0.24, z);
+      C(c, 0.1, 0.16, 0.48, 0.4, 0.86, 0, 0, 0, -0.5);
+      S(c, 0.14, 0.58, 1.06, 0, 1.5, 0.85, 0.8);
+      C(Au, 0, 0.045, 0.4, 0.62, 1.33, 0, 0, 0, -0.25);
+      ["#ff8fc0", "#ffd23c", "#8fd8ff", "#b07cff"].forEach((k, i) => S(k, 0.1, 0.42 - i * 0.08, 1.12 - i * 0.13, 0, 0.8, 1.2, 0.9));
+      C("#ff8fc0", 0.03, 0.09, 0.4, -0.48, 0.52, 0, 0, 0, -0.4);
+      S(Ink, 0.025, 0.62, 1.1, 0.1);
+    }, "心がよごれていると、見えないそうです。"],
+    ["おかしの家", 16e6, () => {
+      B("#c98436", 0.85, 0.55, 0.7, 0, 0.3, 0);
+      C("#7a3a12", 0.05, 0.78, 0.45, 0, 0.8, 0, 0, PI / 4, 0, 4);
+      for (let i = 0; i < 7; i++) S(["#ff5a8a", "#5fd0c0", "#ffe14a", "#fff"][i % 4], 0.06, Math.cos(i * 0.9) * 0.4, 0.72 + i % 2 * 0.1, Math.sin(i * 0.9) * 0.4);
+      B("#fff0d8", 0.22, 0.34, 0.04, 0, 0.2, 0.36);
+      for (const q of [-1, 1]) {
+        B("#8fe0ff", 0.15, 0.15, 0.04, q * 0.27, 0.38, 0.36);
+        C("#fff", 0.04, 0.04, 0.6, q * 0.46, 0.3, 0.37);
+      }
+      S("#e8203c", 0.1, 0, 1.08, 0);
+    }, "かべを3口、食べてしまいました。"],
+    ["オニの金棒", 24e6, () => {
+      C("#3b3d48", 0.2, 0.1, 0.95, 0, 0.78, 0, 0, 0, -0.2);
+      C("#8a5a33", 0.07, 0.07, 0.3, -0.13, 0.18, 0, 0, 0, -0.2);
+      for (let i = 0; i < 12; i++) {
+        const a = i * 2.1, y = 0.5 + i * 0.06;
+        C(Au, 0, 0.045, 0.12, Math.cos(a) * 0.2 + (y - 0.78) * 0.2, y, Math.sin(a) * 0.2, Math.sin(a) * 1.5, 0, -Math.cos(a) * 1.5);
+      }
+      S(Au, 0.08, -0.17, 0.02, 0);
+    }, "オニが今、手ぶらで困っています。"],
+    ["池のネッシー", 95e6, () => {
+      C("#3f9fd0", 0.75, 0.75, 0.08, 0, 0.04, 0, 0, 0, 0, 30);
+      const c = "#5f8f9a";
+      S(c, 0.26, -0.15, 0.15, 0, 1.3, 0.9, 0.8);
+      C(c, 0.09, 0.14, 0.75, 0.22, 0.5, 0, 0, 0, -0.15);
+      S(c, 0.15, 0.34, 0.92, 0, 1.5, 0.85, 0.9);
+      S(c, 0.13, -0.55, 0.1, 0, 1, 0.9, 0.7);
+      S(Ink, 0.03, 0.42, 0.97, 0.12);
+      S(Ink, 0.03, 0.42, 0.97, -0.12);
+    }, "写真はいつも、なぜかピンぼけです。"],
+    ["うごく遊園地", 24e7, () => {
+      C("#5fb04a", 0.72, 0.75, 0.08, 0, 0.04, 0);
+      T("#e8325a", 0.46, 0.03, 0, 0.72, 0);
+      for (let i = 0; i < 8; i++) {
+        const a = i * PI / 4;
+        B("#fff", 0.02, 0.46, 0.02, Math.sin(a) * 0.23, 0.72 + Math.cos(a) * 0.23, 0, 0, 0, -a);
+        S(["#ffb52e", "#4bb8ff", "#5fd08a", "#b07cff"][i % 4], 0.09, Math.sin(a) * 0.46, 0.72 + Math.cos(a) * 0.46, 0);
+      }
+      for (const q of [-1, 1]) C("#fff", 0.03, 0.03, 0.75, q * 0.17, 0.38, -0.06, 0, 0, q * 0.45);
+      C("#ffd23c", 0.02, 0.24, 0.2, 0.5, 0.35, 0.3);
+      C("#ff8fc0", 0.2, 0.2, 0.18, 0.5, 0.17, 0.3);
+    }, "園長ごとついてきます。年中無休です。"],
+    ["打ち出のこづち", 48e7, () => {
+      C(Au, 0.27, 0.27, 0.6, 0, 0.85, 0, 0, 0, PI / 2);
+      for (const q of [-1, 1]) T("#d23a28", 0.27, 0.035, q * 0.24, 0.85, 0, 0, PI / 2);
+      C("#8e2f22", 0.05, 0.06, 0.7, 0, 0.35, 0);
+      S("#fff", 0.1, 0, 0.85, 0.27, 1, 1, 0.3);
+      T("#e8203c", 0.08, 0.02, 0, 0.05, 0);
+      for (let i = 0; i < 5; i++) coin(-0.4 + i * 0.2, 0.06, 0.35, 0.3);
+    }, "ひと振りしたら、おなかが鳴りました。"],
+    ["新かんせんまるごと", 42e8, () => {
+      B("#fff", 1, 0.32, 0.34, -0.12, 0.3, 0);
+      S("#fff", 0.2, 0.4, 0.26, 0, 1.7, 0.85, 0.85);
+      B("#1f6fd0", 1.05, 0.07, 0.36, -0.1, 0.24, 0);
+      for (let i = 0; i < 6; i++) B("#23262f", 0.09, 0.08, 0.36, -0.52 + i * 0.15, 0.38, 0);
+      S("#23262f", 0.1, 0.42, 0.36, 0, 1.2, 0.6, 1);
+      B("#777d85", 1.4, 0.05, 0.45, 0, 0.03, 0);
+    }, "おべんとうの車内販売つきです。"],
+    ["空にうかぶ都市", 13e10, () => {
+      C("#8a6a4a", 0.55, 0.05, 0.45, 0, 0.3, 0, 0, 0, 0, 9);
+      C("#6fb84a", 0.58, 0.55, 0.08, 0, 0.56, 0, 0, 0, 0, 9);
+      for (const p of [[0, 0, 0.6], [0.22, 0.1, 0.4], [-0.24, 0.05, 0.45], [0.08, -0.25, 0.35], [-0.1, 0.27, 0.28], [0.33, -0.12, 0.24]]) {
+        B("#dff4ff", 0.15, p[2], 0.15, p[0], 0.6 + p[2] / 2, p[1]);
+        B("~#ffe14a", 0.05, p[2] * 0.6, 0.16, p[0], 0.6 + p[2] / 2, p[1]);
+      }
+      C(Au, 0, 0.06, 0.25, 0, 1.32, 0);
+      for (const q of [-1, 1]) S("#fff", 0.2, q * 0.5, 0.22, 0.1, 1.4, 0.6, 1);
+    }, "住所はどこに書けばいいのでしょう。"],
+    ["神さまのスマホ", 55e10, () => {
+      B("*#ffd23c", 0.56, 1, 0.1, 0, 0.62, 0);
+      B("~#cfeaff", 0.48, 0.88, 0.02, 0, 0.62, 0.055);
+      for (let i = 0; i < 9; i++) B("~" + ["#ff5a7a", "#ffb52e", "#5fd08a", "#4bb8ff", "#b07cff"][i % 5], 0.1, 0.1, 0.02, -0.15 + i % 3 * 0.15, 0.88 - (i / 3 | 0) * 0.17, 0.07);
+      T("~#fff0a0", 0.3, 0.035, 0, 1.3, 0, PI / 2 - 0.3);
+      for (const q of [-1, 1]) for (let i = 0; i < 3; i++) S("#fff", 0.2 - i * 0.035, q * (0.38 + i * 0.12), 0.68 + i * 0.08, -0.05, 0.7, 1.2, 0.35);
+    }, "着信が8万件。全部お願いごとです。"],
+    ["日本列島まるごと", 14e12, () => {
+      C("#2f8fe0", 0.74, 0.74, 0.07, 0, 0.74, 0, PI / 2, 0, 0, 40);
+      T(Au, 0.74, 0.045, 0, 0.74, 0);
+      [[141, 41.5, 141.9, 39.6, 141, 38.2, 140.9, 36.9, 140.8, 35.7, 139.8, 35, 138.8, 34.7, 137.2, 34.6, 136.8, 34.3, 135.8, 33.5, 135.1, 34.3, 133.9, 34.5, 132.4, 34.2, 131, 34, 130.9, 34.4, 132.6, 35.4, 134.2, 35.6, 135.9, 35.7, 136.7, 36.9, 137.3, 37.5, 137.1, 36.8, 138.5, 37.4, 139.5, 38.4, 140, 39.8, 140, 40.7, 140.3, 41.2], [140, 42, 141, 42.4, 143.2, 42, 144.2, 43, 145.7, 43.4, 144.3, 44, 142.9, 44.6, 141.9, 45.5, 141.6, 44.5, 141.3, 43.3, 140.3, 43.2, 139.9, 42.5], [132.5, 33.3, 133, 32.8, 134.2, 33.3, 134.7, 33.9, 133.9, 34.35, 133, 34.1], [130.9, 33.9, 131.7, 33.5, 131.9, 32.8, 131.4, 31.4, 130.7, 31.1, 130.2, 31.3, 130.1, 32.2, 129.8, 33.2, 130.4, 33.6]].forEach((p, i) => put2(geo("jp" + i, () => {
+        const h = new THREE.Shape();
+        for (let k = 0; k < p.length; k += 2) h[k ? "lineTo" : "moveTo"]((p[k] - 138) * 0.072, (p[k + 1] - 38.3) * 0.088);
+        return new THREE.ExtrudeGeometry(h, { depth: 0.06, bevelEnabled: true, bevelSize: 0.018, bevelThickness: 0.02, bevelSegments: 2 });
+      }), "#5fc04a", 0, 0.74, 0.04));
+      S("#5fc04a", 0.03, -0.52, 0.36, 0.06);
+      S("#fff", 0.03, 0.05, 0.52, 0.13);
+    }, "わたしの家も入っています。家賃はだれに？"],
+    ["世界一長いレシート", 3e12, () => {
+      const w = "#fffdf5";
+      C("#d8d2c4", 0.13, 0.13, 0.62, 0, 1.3, -0.05, 0, 0, PI / 2);
+      C(w, 0.17, 0.17, 0.5, 0, 1.3, -0.05, 0, 0, PI / 2);
+      B(w, 0.5, 0.98, 0.02, 0, 0.8, 0.12);
+      for (let i = 0; i < 9; i++) {
+        B("#8b8177", 0.24, 0.022, 0.03, -0.08, 1.18 - i * 0.085, 0.125);
+        B("#8b8177", 0.08, 0.022, 0.03, 0.17, 1.18 - i * 0.085, 0.125);
+      }
+      B("#e8203c", 0.4, 0.07, 0.03, 0, 0.38, 0.125);
+      put2(geo("rcp", () => {
+        const p = [];
+        for (let i = 0; i <= 10; i++) {
+          const a = i / 10 * PI / 2;
+          p.push([0.12 + 0.14 * (1 - Math.cos(a)), 0.2 - 0.14 * Math.sin(a) + 0.02]);
+        }
+        for (let i = 1; i <= 90; i++) {
+          const u = i / 90;
+          p.push([0.26 + u * 0.75, 0.08 + (1 - Math.cos(u * 10 * PI)) * 0.085 * (1 - u * 0.25)]);
+        }
+        for (let i = 1; i <= 40; i++) {
+          const a = i / 40 * 4.2 * PI, q = 0.15 - i * 28e-4;
+          p.push([1.01 + Math.sin(a) * q, 0.08 + 0.15 - Math.cos(a) * q]);
+        }
+        const o = p.map((c, i) => {
+          const a = p[Math.max(0, i - 1)], b = p[Math.min(p.length - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+          return [-(b[1] - a[1]) / l * 9e-3, (b[0] - a[0]) / l * 9e-3];
+        }), h = new THREE.Shape();
+        p.forEach((c, i) => h[i ? "lineTo" : "moveTo"](c[0] + o[i][0], c[1] + o[i][1]));
+        for (let i = p.length; i--; ) h.lineTo(p[i][0] - o[i][0], p[i][1] - o[i][1]);
+        return new THREE.ExtrudeGeometry(h, { depth: 0.5, bevelEnabled: false });
+      }), w, 0.25, 0, 0, 0, -PI / 2, 0);
+      B(w, 0.5, 0.16, 0.02, 0, 0.27, 0.12);
+    }, "合計3兆円。レジの人が泣いています。"],
+    ["全人類のへそくり", 5e13, () => {
+      const p = "#ff8fb0", d = "#f0688f";
+      S(p, 0.44, 0, 0.5, 0, 1.2, 0.95, 0.95);
+      for (const x of [-0.27, 0.27]) for (const z of [-0.2, 0.2]) C(d, 0.09, 0.1, 0.24, x, 0.12, z);
+      C(d, 0.16, 0.17, 0.12, 0.54, 0.5, 0, 0, 0, PI / 2);
+      for (const q of [-1, 1]) {
+        S(Ink, 0.03, 0.61, 0.52, q * 0.06);
+        S(Ink, 0.045, 0.42, 0.66, q * 0.2);
+        C(d, 0, 0.11, 0.2, 0.22, 0.93, q * 0.2, q * 0.3, 0, -0.2, 4);
+        S("#ff5a80", 0.07, 0.42, 0.48, q * 0.32, 0.5, 0.7, 0.6);
+      }
+      T(d, 0.08, 0.025, -0.55, 0.6, 0, 0, 0, 0, 5);
+      B(Ink, 0.3, 0.03, 0.07, -0.05, 0.925, 0);
+      const bill = (x, y, z, a, b) => {
+        B("#eaf6c8", 0.32, 0.17, 0.012, x, y, z, b, 0, a);
+        B("#3f9f62", 0.27, 0.12, 0.016, x, y, z, b, 0, a);
+        C("#eaf6c8", 0.04, 0.04, 0.02, x, y, z, PI / 2 + b, 0, 0);
+      };
+      [[-0.05, 1.12, 0, 0.1], [-0.3, 1.22, 0.1, 0.7], [0.22, 1.25, 0.05, -0.6], [-0.12, 1.42, -0.05, -0.3], [0.12, 1.5, 0.08, 0.4], [-0.5, 1.42, 0, 0.9], [0.46, 1.48, 0, -0.9], [-0.35, 1.62, 0.05, 0.2], [0.32, 1.7, 0, -0.2], [-0.02, 1.75, 0, 0.6]].forEach(([x, y, z, a], i) => bill(x, y, z, a, i % 3 * 0.3 - 0.3));
+      for (let i = 0; i < 14; i++) coin(Math.cos(i * 2.4) * (0.45 + i * 0.022), 0.05 + i % 2 * 0.05, Math.sin(i * 2.4) * (0.4 + i * 0.015), i % 3 * 0.2);
+    }, "全世界の「実はね…」が、ここに集まっています。"]
   ].map(([n, v, f, say, odd]) => ({ n, v, f, say, odd, lv: Math.log10(v) }));
   const ir = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
   ir.setSize(144, 144, false);
@@ -2731,35 +3466,26 @@ button:focus-visible {
   const is = new THREE.Scene(), ic = new THREE.PerspectiveCamera(26, 1, 0.1, 20), il = addLights(is);
   il.d.position.set(2, 4, 4);
   const grand = (it) => clamp((it.lv - 4) / 6, 0, 1);
-  const rayTex = (c) => {
-    const k = document.createElement("canvas");
-    k.width = k.height = 256;
-    const x = k.getContext("2d");
-    x.translate(128, 128);
-    for (let i = 0; i < 14; i++) {
-      const g2 = x.createLinearGradient(0, 0, 0, -126);
-      const h = c ? `hsla(${i * 51.4},95%,62%,` : "rgba(255,205,50,";
-      g2.addColorStop(0, h + ".95)");
-      g2.addColorStop(1, h + "0)");
-      x.fillStyle = g2;
-      x.rotate(PI / 7);
-      x.beginPath();
-      x.moveTo(-6, 0);
-      x.lineTo(-19, -126);
-      x.lineTo(19, -126);
-      x.lineTo(6, 0);
-      x.fill();
+  const rayTex = (rainbow) => {
+    const N = 256, a = new Uint8Array(N * N * 4), u8 = (v) => clamp(Math.round(v * 255), 0, 255), col = new THREE.Color();
+    for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+      const dx = (x - 127.5) / 127.5, dy = (y - 127.5) / 127.5, q = Math.hypot(dx, dy), t2 = (Math.atan2(dy, dx) / (2 * PI) + 1) * 14, k = Math.floor(t2 + 0.5), off = Math.abs(t2 - k);
+      const ray = clamp((0.34 - off) / 0.07, 0, 1) * (rainbow ? Math.sqrt(clamp(1 - q, 0, 1)) : clamp(1 - q, 0, 1)) * 0.95, core = 0.95 * clamp(1 - q / (rainbow ? 0.42 : 0.62), 0, 1), al = core + ray * (1 - core);
+      if (rainbow) col.setHSL(rainbow > 1 ? [0.76, 0.52, 0.86, 0.13][k % 4] : k % 7 * 0.1428 % 1, 1, rainbow > 1 ? 0.62 : 0.56).convertLinearToSRGB();
+      else col.setRGB(1, 0.8, 0.2);
+      const m = al ? core / al : 1, i = (y * N + x) * 4;
+      a[i] = u8(col.r + (1 - col.r) * m);
+      a[i + 1] = u8(col.g + (0.97 - col.g) * m);
+      a[i + 2] = u8(col.b + (0.8 - col.b) * m);
+      a[i + 3] = u8(al);
     }
-    const g = x.createRadialGradient(0, 0, 0, 0, 0, 80);
-    g.addColorStop(0, "rgba(255,250,215,.95)");
-    g.addColorStop(1, "rgba(255,240,170,0)");
-    x.fillStyle = g;
-    x.fillRect(-128, -128, 256, 256);
-    const t = new THREE.CanvasTexture(k);
+    const t = new THREE.DataTexture(a, N, N, THREE.RGBAFormat);
     t.encoding = THREE.sRGBEncoding;
+    t.magFilter = t.minFilter = THREE.LinearFilter;
+    t.needsUpdate = true;
     return t;
   };
-  const RAY = [rayTex(0), rayTex(1)];
+  const RAY = [rayTex(0), rayTex(1), rayTex(2)];
   let auras = [];
   const FUKU = { n: "福の神", k: "#f6b21b", o: "#d23a28", hat: "ebo", beard: "#fff", s: 1.2 };
   const RANKS = [[0, "旅人", { k: "#2f6fb0", o: Sw }], [3, "商人", { k: "#2f8f6a", o: "#fff" }], [4.7, "大商人", { k: "#7a3fa0", o: Au, cape: "#e8587a" }], [6, "長者", { k: "#d23a28", o: Au, cape: "#1f3a5f", hat: "crown" }], [8, "大長者", { k: "*#f6b21b", o: "#d23a28", cape: "#a8161c", hat: "crown" }], [11, "世界の王", { k: "#ffffff", o: Au, cape: "#6a3fd0", hat: "crown" }], [14, "宇宙の王", { k: "*#5a3fd0", o: "~#5fffe0", cape: "#1c1850", hat: "crown" }]];
@@ -2793,7 +3519,7 @@ button:focus-visible {
     { n: "ひまな鬼", k: "#ffb52e", o: Ink, skin: "#f0705a", hat: "horn", h: "#3a8f5a", s: 1.15, a: 1, b: 9 },
     { n: "青い顔のゆうれい", k: "#fff", o: "#cfe0ff", skin: "#cfe4ff", hat: "hood", a: 1, b: 8 }
   ];
-  const QUIP = { "うちのおばあちゃん": "あらまあ、よろしくねえ", "鑑定士本人": "え、私もですか！？", "迷子の宇宙人": "ワレワレハ、ウレシイ", "地球": "落とさないでね", "太陽": "熱いから気をつけて！", "生きたティラノ": "エサは自分でね…", "しゃべる柴犬": "さんぽ行こう！", "透明人間": "…そこにいるよ", "海ぜんぶ": "こぼさないでね", "ブラックホール": "近づきすぎ注意！", "宇宙ぜんぶ": "ぜんぶあげる！", "永遠の日曜日": "月曜はもう来ないよ", "巨大ロボット": "車庫に入らなくて…", "先代なにこれ長者": "若いの、たのんだぞ", "父のへそくり": "母さんには内緒だぞ", "きまぐれなねこ": "にゃーん", "校長先生のカツラ": "風の日に拾ったんだ", "となりの家のお父さん": "どうも、となりの者です", "担任の先生": "はい、席についてー", "3秒前の自分": "え、ぼくがもう1人！？", "Wi-Fiの電波": "パスワードはひみつ", "このゲームそのもの": "いま遊んでるやつだよ", "てれやのおばけ": "は、はずかしい…", "富士山": "重いよ、気をつけて" };
+  const QUIP = { "神さまのスマホ": "充電は無限だよ", "日本列島まるごと": "わたしの家も入ってる…", "全人類のへそくり": "だれにも言わないでね…", "世界一長いレシート": "レシートいりますか？", "空にうかぶ都市": "ゆれるから気をつけて", "やる気のない忍者": "…行かなきゃダメ？", "二度寝の神さま": "あと5分…", "ざしきわらし": "おかし、ちょうだい", "名前つきのプリン": "ぼくのじゃないけど…", "ねこ入りのこたつ": "出てこないんだ…", "しゃべる自動販売機": "まいど！", "ペンギンの行列": "ついておいでー", "しゃべるサボテン": "水、少なめでね", "手まねきする手": "おいで、おいで", "うちのおばあちゃん": "あらまあ、よろしくねえ", "鑑定士本人": "え、私もですか！？", "迷子の宇宙人": "ワレワレハ、ウレシイ", "地球": "落とさないでね", "太陽": "熱いから気をつけて！", "生きたティラノ": "エサは自分でね…", "しゃべる柴犬": "さんぽ行こう！", "透明人間": "…そこにいるよ", "海ぜんぶ": "こぼさないでね", "ブラックホール": "近づきすぎ注意！", "宇宙ぜんぶ": "ぜんぶあげる！", "永遠の日曜日": "月曜はもう来ないよ", "巨大ロボット": "車庫に入らなくて…", "先代なにこれ長者": "若いの、たのんだぞ", "父のへそくり": "母さんには内緒だぞ", "きまぐれなねこ": "にゃーん", "校長先生のカツラ": "風の日に拾ったんだ", "となりの家のお父さん": "どうも、となりの者です", "担任の先生": "はい、席についてー", "3秒前の自分": "え、ぼくがもう1人！？", "Wi-Fiの電波": "パスワードはひみつ", "このゲームそのもの": "いま遊んでるやつだよ", "てれやのおばけ": "は、はずかしい…", "富士山": "重いよ、気をつけて" };
   const tree = (x, z, c, c2, s = 1) => {
     C(Dk, 0.16 * s, 0.22 * s, 1.2 * s, x, 0.6 * s, z);
     S(c, 1.1 * s, x, 2 * s, z, 1, 0.9, 1);
@@ -3001,12 +3727,15 @@ button:focus-visible {
   };
   const stale = (x) => (used.has(x) ? 0.55 : 0) + (seen.includes(x.n) ? 0.16 : 0);
   const near = (lv, ban) => {
-    const c = I.filter((x) => !ban.has(x)).map((x) => [Math.abs(x.lv - lv) + R() * 0.16 + stale(x), x]).sort((a, b) => a[0] - b[0]);
+    const c = I.filter((x) => !ban.has(x) && x.v < cap()).map((x) => [Math.abs(x.lv - lv) + R() * 0.16 + stale(x), x]).sort((a, b) => a[0] - b[0]);
     return c[0][1];
   };
   const GOAL = 8.2;
   const ahead = () => st.item.lv - GOAL * (1 - st.t / TIME), pace = () => clamp(1 - ahead() * 0.4, 0.15, 2);
-  const RARE = 1e6;
+  const RARE = 1e6, NIJI = 1e10, KAMI = 1e12;
+  const NIJI_ROOM = 20, KAMI_ROOM = 25;
+  const tier = (x) => x.v >= KAMI ? 3 : x.v >= NIJI ? 2 : x.v >= RARE ? 1 : 0;
+  const cap = () => st.room >= KAMI_ROOM ? Infinity : st.room >= NIJI_ROOM ? KAMI : NIJI;
   let recent = [], hope = /* @__PURE__ */ new Map();
   const tag = (txt, cls = "") => {
     const e = document.createElement("div");
@@ -3169,6 +3898,32 @@ button:focus-visible {
   $("ok").onclick = (e) => {
     if (!e.detail) deal2();
   };
+  const ZK = "nanikore-zukan";
+  let zk = {}, zNew = {};
+  try {
+    const a = JSON.parse(localStorage.getItem(ZK));
+    if (a && typeof a == "object" && !Array.isArray(a)) zk = a;
+  } catch (e) {
+  }
+  const ZL = I.filter((x) => tier(x) > 1).sort((a, b) => a.v - b.v);
+  const zCount = () => ZL.filter((x) => zk[x.n]).length;
+  const zClose = () => {
+    if (!$("zd").hidden) $("zd").hidden = true;
+    else {
+      $("zk").hidden = true;
+      zNew = {};
+      zLabel2();
+    }
+  };
+  document.querySelectorAll(".zb").forEach((b) => b.onclick = zOpen2);
+  $("zx").onclick = zClose;
+  $("zd").onclick = (e) => {
+    if (e.target == $("zd") || e.target.tagName == "BUTTON") $("zd").hidden = true;
+  };
+  addEventListener("keydown", (e) => {
+    if (e.key == "Escape" && !$("zk").hidden) zClose();
+  });
+  zLabel2();
   const stage = grp(() => {
     const f = B("#6d1f16", 30, 0.2, 20, 0, -0.1, 0);
     f.receiveShadow = true;
@@ -3176,7 +3931,7 @@ button:focus-visible {
     for (let i = 0; i < 6; i++) {
       const x = -5 + i * 2;
       B(Au, 1.95, 4.6, 0.12, x, 2.3, -3.4, 0, i % 2 ? 0.22 : -0.22);
-      S("#2f7a3a", 0.7, x, 1.2 + i % 3 * 0.7, -3.2, 1.2, 0.45, 0.3);
+      S("#e39a14", 0.7, x, 1.2 + i % 3 * 0.7, -3.2, 1.2, 0.45, 0.3);
       S("#d23a28", 0.24, x + 0.3, 2.9 - i % 2 * 0.5, -3.15, 1, 1, 0.4);
     }
     C("#a8261c", 1.15, 1.3, 0.7, 0, 0.35, 0, 0, 0, 0, 28);
@@ -3236,6 +3991,7 @@ button:focus-visible {
     const it = st.item, chain = st.chain;
     $("hud").hidden = true;
     clearWorld2();
+    document.documentElement.style.background = document.body.style.background = "#3a0f0a";
     st.mode = "judge";
     st.jt = 0;
     hero.visible = false;
